@@ -1,0 +1,73 @@
+.card {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 300px;
+  grid-template-rows: 1fr auto;
+  width: 300px;
+  height: 350px;
+  background-color: white;
+  padding: 2em 2em none none;
+  border-radius: 10px;
+}
+
+.wrapper {
+  display: grid;
+  width: 100vw;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1em;
+  justify-items: center;
+  justify-content: center;
+}
+
+.price-role-div {
+  border-radius: 10px;
+  padding: 2em;
+  background-color: #fef4e3;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.5em;
+}
+
+.main {
+  margin-top: 1em;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main h1 {
+  font-weight: 700;
+}
+
+.bottom img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.role {
+  font-size: 20px;
+}
+
+.bottom {
+  gap: 1em;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  height: auto;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.5vw;
+  padding: 20px;
+  justify-self: end;
+  border: 1px solid #dadada;
+}
+
+.btn {
+  width: 70px;
+  height: 50%;
+  border-radius: 20px;
+  background-color: #141417;
+  color: white;
+}
